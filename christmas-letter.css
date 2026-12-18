@@ -1,0 +1,137 @@
+div{
+    margin: 0 auto;
+}
+p{
+    margin: 0 auto;
+}
+.title{
+    font-family: "Mountains of Christmas", cursive;
+    font-size: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #c58baa;
+    border: 5px solid #d5e9f8;
+    background-color: #d5e9f8;
+    width: 70%;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+.author{
+    font-family: "Caveat", cursive;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #c58baa;
+    margin-top: 20px;
+}
+.vinyl{
+    display: block;
+    margin: 20px auto;
+    width: 220px;
+    height: 220px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    background:
+        radial-gradient(circle, 
+            #fff9fc 0 6px,
+            #c58baa 7px 40px,
+            transparent 41px),
+        conic-gradient(
+            transparent 0 40deg, #fff6 60deg,
+            transparent 80deg 220deg,
+            #fff6 240deg, transparent 260deg),
+        repeating-radial-gradient(circle,
+            #222 0 3px, #3a3a3a 4px);
+    animation: spin 3s linear infinite;
+    animation-play-state: paused;
+}
+.vinyl.playing{
+    animation-play-state: running;
+}
+@keyframes spin{
+        to { transform: rotate(360deg); }
+}
+.vinyl::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: conic-gradient(
+        transparent, #fff5, transparent 25%,
+        transparent 50%, #fff5 50%, #fff5 75%,)
+}
+.vinyl{
+    position: relative;
+}
+.vinyl::before{
+    content: "";
+    position: absolute;
+    inset: 50px;
+    border-radius: 50%;
+    background: url("Last\ Christmas\ photo.jpg") center/cover;
+}
+.song-title{
+    font-family: "Caveat", cursive;
+    font-size: 30px;
+    text-align: center;
+    color: #344767;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+.snowflake{
+    position: fixed;
+    top: -40px;
+    color: #9cc9ee;        
+    pointer-events: none;  
+    animation: fall linear forwards;
+}
+
+@keyframes fall{
+    to { transform: translateY(110vh) rotate(360deg); }
+}
+.letter{
+    font-family: "Caveat", cursive;
+    text-align: center;
+    color: #344767;
+    width: 50%;
+    background-color: rgb(167, 219, 228);
+    padding: 30px;
+    border-style: dashed;
+    margin-top: 50px;
+}
+.p1{
+    display:block;
+    margin-bottom: 1.5em
+}
+.p2{
+    display:block;
+    margin-bottom: 1.5em
+}
+.p3{
+    display:block;
+    margin-bottom: 1.5em
+}
+.p4{
+    display:block;
+    margin-bottom: 1.5em
+}
+.audio{
+    display:block;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+.gift{
+    text-align: center;
+    margin-top: 50px;
+}
+.gift{
+    display:block;
+    margin: 0 auto;
+    font-size: 50px;
+}
+body{
+    background-color: #fff9fc;
+}
